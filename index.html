@@ -126,14 +126,12 @@ dialog.menu nav a{padding:12px 0;border-bottom:1px solid var(--line);font:600 30
 
 /* case study */
 .shot{display:block;border:1px solid var(--line);margin-bottom:32px}
-.facts div{display:grid;grid-template-columns:120px 1fr;gap:16px;padding:12px 0;border-top:1px solid var(--line)}
-.facts dt{color:var(--muted)}
 #realisation h3{margin-bottom:16px}
 #realisation h3 small{font:400 14px/1.4 "Radio Canada",system-ui,sans-serif;color:var(--muted);margin-left:8px}
 /* creations side by side; scrolls sideways once there are more than fit */
 .cases{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 32px)/2);gap:32px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:16px}
 .case{scroll-snap-align:start;min-width:0}
-@media(max-width:860px){.cases{grid-auto-columns:85%;gap:20px}.cases .facts div{grid-template-columns:80px 1fr}}
+@media(max-width:860px){.cases{grid-auto-columns:85%;gap:20px}}
 
 /* prices: one comparison table */
 .tw{overflow-x:auto}
@@ -424,10 +422,6 @@ footer :focus-visible{outline-color:#fff}
     <a class="shot" href="https://firexcorn.github.io/console-launcher-site/" target="_blank" rel="noopener"><img src="img/launcher-1440.webp" alt="Page d'accueil du site Console Launcher, réalisé par Agence Web" width="1440" height="860" loading="lazy"></a>
     <div class="col">
       <h3>Console Launcher</h3>
-      <dl class="facts">
-        <div><dt>Besoin</dt><dd>Faire comprendre et télécharger un logiciel.</dd></div>
-        <div><dt>Résultat</dt><dd>Une page claire, rapide sur téléphone, avec le bouton de téléchargement toujours visible.</dd></div>
-      </dl>
       <a class="tlink" href="https://firexcorn.github.io/console-launcher-site/" target="_blank" rel="noopener">Visiter le site</a>
     </div>
   </article>
@@ -435,10 +429,6 @@ footer :focus-visible{outline-color:#fff}
     <a class="shot" href="https://firexcorn.github.io/freefall-maquette/" target="_blank" rel="noopener"><img src="img/freefall-1440.webp" alt="Page d'accueil de la maquette du site Freefall, réalisée par Agence Web" width="1440" height="860" loading="lazy"></a>
     <div class="col">
       <h3>Freefall <small>maquette non officielle</small></h3>
-      <dl class="facts">
-        <div><dt>Besoin</dt><dd>Présenter en français un logiciel libre pour Mac qu'on pilote à la voix.</dd></div>
-        <div><dt>Résultat</dt><dd>Un site complet de cinq pages&nbsp;: accueil, commandes, installation et pages légales.</dd></div>
-      </dl>
       <a class="tlink" href="https://firexcorn.github.io/freefall-maquette/" target="_blank" rel="noopener">Visiter le site</a>
     </div>
   </article>
